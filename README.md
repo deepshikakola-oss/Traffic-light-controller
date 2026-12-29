@@ -21,7 +21,7 @@ This is a fundamental digital design project developed to practice Verilog codin
 ```text
 Traffic-Signal-Controller/
 │
-├── traffic_controller.v
+├── design.v
 ├── testbench.v
 └── README.md
 ```
